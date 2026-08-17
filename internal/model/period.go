@@ -39,7 +39,7 @@ func ParsePeriod(p string) (ParsedPeriod, error) {
 		return ParsedPeriod{}, fmt.Errorf("malformed period %q: bad month", p)
 	}
 	pp := ParsedPeriod{Year: year, Month: m, Freq: FrequencyMonthly}
-	if m < 6 {
+	if m <= 6 {
 		pp.Half = 1
 	} else {
 		pp.Half = 2
