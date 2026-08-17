@@ -1,0 +1,17 @@
+country,period,freq,metric,powertrain,value,unit
+Germany,2023-H1,semiannual,registrations,total,700,thousands
+Germany,2023-H1,semiannual,registrations,bev,90,thousands
+Germany,2023-H1,semiannual,registrations,phev,140,thousands
+Germany,2023-H1,semiannual,registrations,ice,470,thousands
+Germany,2023-H2,semiannual,registrations,total,680,thousands
+Germany,2023-H2,semiannual,registrations,bev,95,thousands
+Germany,2023-H2,semiannual,registrations,phev,135,thousands
+Germany,2023-H2,semiannual,registrations,ice,450,thousands
+Germany,2024-H1,semiannual,registrations,total,720,thousands
+Germany,2024-H1,semiannual,registrations,bev,130,thousands
+Germany,2024-H1,semiannual,registrations,phev,145,thousands
+Germany,2024-H1,semiannual,registrations,ice,445,thousands
+Germany,2024-H2,semiannual,registrations,total,700,thousands
+Germany,2024-H2,semiannual,registrations,bev,140,thousands
+Germany,2024-H2,semiannual,registrations,phev,140,thousands
+Germany,2024-H2,semiannual,registrations,ice,420,thousands

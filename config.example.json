@@ -1,0 +1,28 @@
+{
+  "countries": ["France", "Germany", "Spain", "Italy"],
+  "time_window": { "start": "2023-H1", "end": "2024-H2" },
+  "confidence": 0.95,
+  "target": "semiannual",
+  "cleaning": {
+    "drop_duplicates": true,
+    "missing_strategy": "error",
+    "caliber_tolerance": 0.02,
+    "prefer_granular": true
+  },
+  "conversions": {
+    "units": 1,
+    "thousands": 1000,
+    "k": 1000,
+    "million": 1000000
+  },
+  "stats": {
+    "min_sample": 2,
+    "continuity_correction": true
+  },
+  "output": {
+    "dir": "out",
+    "format": "csv",
+    "tables": true,
+    "charts": true
+  }
+}

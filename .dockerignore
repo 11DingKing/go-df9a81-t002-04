@@ -1,0 +1,4 @@
+out/
+out_*/
+.git/
+**/.DS_Store
